@@ -1,10 +1,13 @@
 import logo from './logo.svg';
 import './App.css';
+import Header from './components/Header';
+import Body from './components/Body';
 
 function App() {
   return (
-    <div className="text-3xl font-bold text-green-800">
-      Netflix GPT
+    <div>
+      
+      <Body></Body>
     </div>
   );
 }
