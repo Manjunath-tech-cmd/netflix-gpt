@@ -1,8 +1,26 @@
-import React from 'react'
+import React, { useEffect } from 'react'
+import Header from './Header'
+import { API_OPTION } from '../constants';
+import { useDispatch } from 'react-redux';
+import { addMovie } from '../util/MovieSlice';
+import { useNowPlayingMovies } from '../customHook/useNowPlayingMovies';
+import MainContainer from './MainContainer';
+import { SecondaryContainer } from './SecondaryContainer';
 
 const Browse = () => {
+  useNowPlayingMovies();
   return (
-    <div>Browse</div>
+    <div>
+      <Header/>
+      {/* -- Main Contaainer
+            -- VideoTitle
+            -- VideoBackground
+      -- Secondary Container
+            -- MoviesList */}
+
+         <MainContainer/>
+         <SecondaryContainer/>   
+    </div>
   )
 }
 
