@@ -6,9 +6,11 @@ import { addMovie } from '../util/MovieSlice';
 import { useNowPlayingMovies } from '../customHook/useNowPlayingMovies';
 import MainContainer from './MainContainer';
 import { SecondaryContainer } from './SecondaryContainer';
+import { usePopularMovies } from '../customHook/usePopularMovies';
 
 const Browse = () => {
   useNowPlayingMovies();
+  usePopularMovies();
   return (
     <div>
       <Header/>

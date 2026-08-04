@@ -4,7 +4,8 @@ const movieSlice = createSlice({
     name: 'movie',
     initialState: {
         movie: null,
-        trailer: null
+        trailer: null,
+        popularMovie: null
     },
     reducers: {
         addMovie : (state, action) => {
@@ -12,10 +13,13 @@ const movieSlice = createSlice({
         },
         addMovieTrailer: (state, action)=>{
             state.trailer = action.payload;
+        },
+        addPopularMovie: (state, action)=>{
+            state.popularMovie = action.payload;
         }
     }
 });
 
 export default movieSlice.reducer;
 
-export const {addMovie, addMovieTrailer} = movieSlice.actions; 
+export const {addMovie, addMovieTrailer, addPopularMovie} = movieSlice.actions; 
