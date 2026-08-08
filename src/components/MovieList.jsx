@@ -1,7 +1,6 @@
 import { MovieCard } from "./MovieCard"
 
 export const MovieList = ({ movies, title }) => {
-    console.log(movies, 'movies12456');
     if (!movies) return;
 
     return (
