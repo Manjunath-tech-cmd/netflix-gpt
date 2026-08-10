@@ -14,7 +14,7 @@ export const SUPPORTED_LANG = [{identifier: "en", name: "English"},
 
 ]
 
-export const OPEN_AI_KEY = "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";
+export const OPEN_AI_KEY = "";
 
 export const moviesByGenre = {
   Action: ["K.G.F: Chapter 1", "K.G.F: Chapter 2", "Ugramm", "Mufti", "Salaar"],
