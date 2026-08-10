@@ -14,7 +14,6 @@ export const SUPPORTED_LANG = [{identifier: "en", name: "English"},
 
 ]
 
-export const OPEN_AI_KEY = "";
 
 export const moviesByGenre = {
   Action: ["K.G.F: Chapter 1", "K.G.F: Chapter 2", "Ugramm", "Mufti", "Salaar"],
