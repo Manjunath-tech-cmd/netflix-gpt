@@ -3,15 +3,19 @@ import { createSlice } from "@reduxjs/toolkit";
  const gptSlice = createSlice({
     name: 'gpt',
     initialState : {
-        showGptView: false
+        showGptView: false,
+        movieResults: null
     },
     reducers: {
         toggleGPtView: (state)=>{
             state.showGptView = !state.showGptView;
+        },
+        addSearchedMovies: (state, action)=> {
+            state.movieResults = action.payload;
         }
     } 
 });
 
 export default gptSlice.reducer;
 
-export const {toggleGPtView} = gptSlice.actions;
+export const {toggleGPtView, addSearchedMovies} = gptSlice.actions;
